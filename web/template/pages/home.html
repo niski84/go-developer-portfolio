@@ -1,0 +1,239 @@
+{{define "title"}}Nick Skitch — Go & AI Engineer{{end}}
+
+{{define "content"}}
+<!-- Hero -->
+<section class="py-20 px-4">
+    <div class="max-w-4xl mx-auto">
+        <p class="text-blue-400 text-sm font-medium tracking-wider uppercase mb-4">Go Engineer · AI Systems · Infrastructure</p>
+        <h1 class="text-4xl md:text-5xl font-bold text-white leading-tight mb-6">
+            I build <span class="gradient-text">production AI systems</span> that run on your own hardware.
+        </h1>
+        <p class="text-lg text-gray-400 max-w-2xl mb-8 leading-relaxed">
+            I'm a Go engineer focused on ambient intelligence, event-driven architectures, and self-hosted platforms. My work sits at the intersection of local-first AI, real-time data pipelines, and multi-agent orchestration — solving problems that most teams haven't encountered yet.
+        </p>
+        <div class="flex flex-wrap gap-2 mb-8">
+            <span class="tag text-blue-300 border-blue-800 bg-blue-900 bg-opacity-30">Go</span>
+            <span class="tag text-purple-300 border-purple-800 bg-purple-900 bg-opacity-30">Local LLMs</span>
+            <span class="tag text-pink-300 border-pink-800 bg-pink-900 bg-opacity-30">RAG Systems</span>
+            <span class="tag text-green-300 border-green-800 bg-green-900 bg-opacity-30">Event-Driven Pipelines</span>
+            <span class="tag text-yellow-300 border-yellow-800 bg-yellow-900 bg-opacity-30">Multi-Agent Orchestration</span>
+            <span class="tag text-indigo-300 border-indigo-800 bg-indigo-900 bg-opacity-30">Whisper / STT</span>
+            <span class="tag text-gray-300 border-gray-700 bg-gray-800 bg-opacity-30">Self-Hosted Infrastructure</span>
+        </div>
+        <div class="flex gap-4">
+            <a href="https://github.com/niski84" target="_blank" class="inline-block bg-white text-gray-900 px-6 py-3 rounded-lg font-medium hover:bg-gray-200 transition-colors text-sm">
+                View on GitHub
+            </a>
+            <a href="https://linkedin.com/in/nickskitch" target="_blank" class="inline-block border border-gray-600 text-gray-300 px-6 py-3 rounded-lg font-medium hover:border-gray-400 hover:text-white transition-colors text-sm">
+                LinkedIn
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Flagship: Nōgura -->
+<section class="py-16 px-4" style="background:#0d1220;">
+    <div class="max-w-5xl mx-auto">
+        <div class="section-line mb-4"></div>
+        <h2 class="text-3xl font-bold text-white mb-2">Flagship Project</h2>
+        <p class="text-gray-500 text-sm mb-10">Where most of my R&D energy goes</p>
+
+        <div class="card p-8">
+            <div class="flex flex-col lg:flex-row lg:gap-10">
+                <div class="flex-1">
+                    <p class="text-purple-400 text-xs font-semibold tracking-wider uppercase mb-2">Ambient Intelligence Platform</p>
+                    <h3 class="text-2xl font-bold text-white mb-4">Nōgura — Your Ambient Voice Brain</h3>
+                    <p class="text-gray-400 leading-relaxed mb-6">
+                        A production-grade ambient intelligence platform built entirely in Go. It runs as a single binary on your local machine — always listening, always learning, entirely private. Nōgura captures everything you say, extracts structured knowledge, and builds a compounding second brain in your Obsidian vault.
+                    </p>
+                    <p class="text-gray-400 leading-relaxed mb-6">
+                        This isn't a toy wrapper around an API. It's a full event-driven pipeline with 6 concurrent extraction workers, confidence-scored intent vectors, temporal claim tiering, and a living knowledge graph — all orchestrated through a pub/sub hub with real-time SSE streaming to the browser.
+                    </p>
+                    <a href="https://github.com/niski84/2nd-whisper-brain" target="_blank" class="text-blue-400 hover:text-blue-300 text-sm font-medium">View on GitHub →</a>
+                </div>
+                <div class="flex-1 mt-8 lg:mt-0">
+                    <h4 class="text-sm font-semibold text-gray-400 uppercase tracking-wider mb-4">Technical Highlights</h4>
+                    <ul class="space-y-3 text-sm text-gray-300">
+                        <li class="flex gap-3"><span class="text-blue-400 mt-0.5">▸</span><span><strong class="text-white">Semantic Action Vectors</strong> — Transforms raw speech into structured <code class="text-xs bg-gray-800 px-1.5 py-0.5 rounded">{target_entity, intent_vector, metadata_params}</code> with probabilistic confidence gating (&#60;0.85 → dropped, logged for review)</span></li>
+                        <li class="flex gap-3"><span class="text-blue-400 mt-0.5">▸</span><span><strong class="text-white">Temporal Claim Tiering</strong> — Memory classified as Lasting, Session, or Transient with decay — prevents stale beliefs from accumulating when plans change</span></li>
+                        <li class="flex gap-3"><span class="text-blue-400 mt-0.5">▸</span><span><strong class="text-white">Rolling Entity Cache</strong> — 30-minute TTL entity map injected into LLM prompts to resolve pronouns ("it" → actual entity) without hallucination</span></li>
+                        <li class="flex gap-3"><span class="text-blue-400 mt-0.5">▸</span><span><strong class="text-white">Knowledge Graph Extraction</strong> — Extracts <code class="text-xs bg-gray-800 px-1.5 py-0.5 rounded">[subject, relation, object]</code> triples with confidence scores and evidence quotes pinned to sessions</span></li>
+                        <li class="flex gap-3"><span class="text-blue-400 mt-0.5">▸</span><span><strong class="text-white">Dual-Pass Transcription</strong> — Local whisper.cpp primary pass, automatic clarity re-pass for unclear segments via higher-accuracy endpoint or OpenAI fallback</span></li>
+                        <li class="flex gap-3"><span class="text-blue-400 mt-0.5">▸</span><span><strong class="text-white">MCP Server</strong> — Companion binary exposes vault, sessions, and claims via Model Context Protocol — queryable from Claude Desktop, Cursor, or any MCP-compatible tool</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Current Challenges -->
+<section class="py-16 px-4">
+    <div class="max-w-5xl mx-auto">
+        <div class="section-line mb-4"></div>
+        <h2 class="text-3xl font-bold text-white mb-2">Problems I'm Solving Right Now</h2>
+        <p class="text-gray-500 text-sm mb-10">The hard parts that don't have good answers yet</p>
+
+        <div class="grid md:grid-cols-2 gap-6">
+            <div class="card p-6">
+                <h3 class="text-lg font-bold text-white mb-3">Intent-Aware Data Organization</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Most RAG systems blindly embed documents into a vector database and hope cosine similarity surfaces the right context. That breaks down fast with personal knowledge — you need to capture <em>intent</em>, temporal context, and confidence level alongside the content. I'm building structured extraction pipelines that produce semantically typed claims, not just text chunks, so the system can reason about what you <em>meant</em>, not just what you <em>said</em>.
+                </p>
+            </div>
+            <div class="card p-6">
+                <h3 class="text-lg font-bold text-white mb-3">Memory That Knows When to Forget</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Persistent memory systems accumulate stale beliefs. When you say "I'm switching to Python for this project" on Tuesday but said "I'll use Go" on Monday, a naive system holds both as equally true. Temporal claim tiering with confidence decay addresses this — every piece of extracted knowledge has a stability classification that determines how long it persists and how much weight it carries in downstream synthesis.
+                </p>
+            </div>
+            <div class="card p-6">
+                <h3 class="text-lg font-bold text-white mb-3">Multi-Agent Context Routing</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    When you dispatch work to an AI agent, the quality depends entirely on what context you give it. I'm building LLM-backed context routers that select the most relevant vault pages, claims, and knowledge graph fragments for each task — with a relevance gate that rejects low-signal context before it pollutes the agent's prompt window.
+                </p>
+            </div>
+            <div class="card p-6">
+                <h3 class="text-lg font-bold text-white mb-3">Confidence-Gated Execution</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Voice-driven systems need to distinguish "I'm thinking about building a dashboard" from "Computer, turn off the living room lights." Semantic action vectors with self-scoring confidence (0.0–1.0) let the system separate hypotheticals from commitments. Vectors below 0.85 confidence are logged but never executed — preventing the system from acting on half-formed thoughts.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- More Projects -->
+<section class="py-16 px-4" style="background:#0d1220;">
+    <div class="max-w-5xl mx-auto">
+        <div class="section-line mb-4"></div>
+        <h2 class="text-3xl font-bold text-white mb-2">Other Projects</h2>
+        <p class="text-gray-500 text-sm mb-10">Self-hosted tools and platforms I've built and run daily</p>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="card p-6">
+                <p class="text-blue-400 text-xs font-semibold tracking-wider uppercase mb-2">Process Orchestration</p>
+                <h3 class="text-lg font-bold text-white mb-2">Deck Hub</h3>
+                <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                    Web-based supervisor that manages 40+ Go services on a single machine — process lifecycle, health polling, auto-restart, Fly.io hibernation schedules, and LLM-powered project indexing. The command center for the entire workspace.
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                    <span class="tag text-gray-400 border-gray-700 text-xs">Go</span>
+                    <span class="tag text-gray-400 border-gray-700 text-xs">Systemd</span>
+                    <span class="tag text-gray-400 border-gray-700 text-xs">SSE</span>
+                </div>
+            </div>
+
+            <div class="card p-6">
+                <p class="text-green-400 text-xs font-semibold tracking-wider uppercase mb-2">AI Code Agent</p>
+                <h3 class="text-lg font-bold text-white mb-2">Patch Hatch</h3>
+                <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                    AI-powered code change agent that accepts plain-English descriptions and dispatches them to Claude Code for implementation. Integrated with Nōgura's skill dispatch system — you can describe a code change by voice and it gets routed to the right repo with full context.
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                    <span class="tag text-gray-400 border-gray-700 text-xs">Claude Code</span>
+                    <span class="tag text-gray-400 border-gray-700 text-xs">Multi-Agent</span>
+                    <span class="tag text-gray-400 border-gray-700 text-xs">Zellij</span>
+                </div>
+            </div>
+
+            <div class="card p-6">
+                <p class="text-purple-400 text-xs font-semibold tracking-wider uppercase mb-2">Smart Home Dashboard</p>
+                <h3 class="text-lg font-bold text-white mb-2">Smash Deck Family</h3>
+                <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                    A suite of self-hosted web dashboards for controlling smart home devices — UniFi network gear, Wyze cameras, LG TVs, Plex media servers. Each is a single Go binary with embedded web UI (HTMX + Alpine.js + DaisyUI).
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                    <span class="tag text-gray-400 border-gray-700 text-xs">Go</span>
+                    <span class="tag text-gray-400 border-gray-700 text-xs">HTMX</span>
+                    <span class="tag text-gray-400 border-gray-700 text-xs">Tailscale</span>
+                </div>
+            </div>
+
+            <div class="card p-6">
+                <p class="text-yellow-400 text-xs font-semibold tracking-wider uppercase mb-2">Voice Control</p>
+                <h3 class="text-lg font-bold text-white mb-2">Scene Runner</h3>
+                <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                    Voice-activated smart home automation engine. Wake word triggers ("Computer, movie mode") execute multi-step scenes — dim lights, switch TV input, start Plex playback — all orchestrated through Go with sub-second latency.
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                    <span class="tag text-gray-400 border-gray-700 text-xs">Go</span>
+                    <span class="tag text-gray-400 border-gray-700 text-xs">Anthropic API</span>
+                    <span class="tag text-gray-400 border-gray-700 text-xs">IoT</span>
+                </div>
+            </div>
+
+            <div class="card p-6">
+                <p class="text-red-400 text-xs font-semibold tracking-wider uppercase mb-2">E-Commerce Monitoring</p>
+                <h3 class="text-lg font-bold text-white mb-2">eBay Watch</h3>
+                <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                    Self-hosted dashboard that monitors eBay saved searches by scraping public listings. Deployed on Fly.io with automated hibernation schedules to minimize cost — wakes during business hours, sleeps overnight.
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                    <span class="tag text-gray-400 border-gray-700 text-xs">Go</span>
+                    <span class="tag text-gray-400 border-gray-700 text-xs">Fly.io</span>
+                    <span class="tag text-gray-400 border-gray-700 text-xs">Scraping</span>
+                </div>
+            </div>
+
+            <div class="card p-6">
+                <p class="text-indigo-400 text-xs font-semibold tracking-wider uppercase mb-2">Dev Tooling</p>
+                <h3 class="text-lg font-bold text-white mb-2">GoApe</h3>
+                <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                    Workspace-wide developer tool API — code search, AST symbol indexing, structured grep, test runners, git operations, and refactoring tools. Powers the AI coding agents with workspace context across 40+ repositories.
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                    <span class="tag text-gray-400 border-gray-700 text-xs">Go</span>
+                    <span class="tag text-gray-400 border-gray-700 text-xs">AST</span>
+                    <span class="tag text-gray-400 border-gray-700 text-xs">REST API</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Architecture Philosophy -->
+<section class="py-16 px-4">
+    <div class="max-w-4xl mx-auto">
+        <div class="section-line mb-4"></div>
+        <h2 class="text-3xl font-bold text-white mb-2">How I Build</h2>
+        <p class="text-gray-500 text-sm mb-10">Principles behind the work</p>
+
+        <div class="space-y-6 text-gray-400 leading-relaxed">
+            <p>
+                <strong class="text-white">Local-first, privacy-default.</strong> Every system I build runs on hardware you own. Cloud APIs are fallbacks, not foundations. Nōgura processes your voice locally through whisper.cpp and Ollama before any data leaves your machine — and even cloud fallback routes through OpenRouter, not vendor lock-in.
+            </p>
+            <p>
+                <strong class="text-white">Single-binary Go.</strong> No container orchestration for things that don't need it. Each project compiles to one binary with embedded static assets, reads a PORT from the environment, and starts in under a second. Forty of these run on a single Linux box managed by Deck Hub.
+            </p>
+            <p>
+                <strong class="text-white">Event-driven, not request-driven.</strong> The interesting problems — ambient transcription, knowledge extraction, multi-agent dispatch — are inherently asynchronous. A central pub/sub hub with typed events lets workers operate independently, fail independently, and scale independently.
+            </p>
+            <p>
+                <strong class="text-white">Math before magic.</strong> Deterministic Go code handles statistics, scoring, and routing decisions. LLMs narrate and synthesize — they don't make operational choices. This prevents hallucination from corrupting the pipeline and makes the system auditable.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="py-16 px-4" style="background:#0d1220;">
+    <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-3xl font-bold text-white mb-4">Let's Talk</h2>
+        <p class="text-gray-400 mb-8">
+            I'm interested in roles and collaborations at the intersection of Go systems engineering and applied AI.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+            <a href="mailto:nickskitch@gmail.com" class="bg-white text-gray-900 px-6 py-3 rounded-lg font-medium hover:bg-gray-200 transition-colors text-sm">
+                nickskitch@gmail.com
+            </a>
+            <a href="https://github.com/niski84" target="_blank" class="border border-gray-600 text-gray-300 px-6 py-3 rounded-lg font-medium hover:border-gray-400 hover:text-white transition-colors text-sm">
+                GitHub — @niski84
+            </a>
+            <a href="https://linkedin.com/in/nickskitch" target="_blank" class="border border-gray-600 text-gray-300 px-6 py-3 rounded-lg font-medium hover:border-gray-400 hover:text-white transition-colors text-sm">
+                LinkedIn
+            </a>
+        </div>
+    </div>
+</section>
+{{end}}
