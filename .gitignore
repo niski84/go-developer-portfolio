@@ -1,3 +1,5 @@
 node_modules/
 .env
 *.exe
+go_developer_portfolio
+logs/
